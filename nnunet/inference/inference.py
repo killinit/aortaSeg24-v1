@@ -37,9 +37,9 @@ def run():
     if not os.path.exists(output_folder):
         os.makedirs(output_folder, mode=777, exist_ok=True)
     
-    input_files = glob(str(input_folder + "/*.tiff")) + glob(str(input_folder + "/*.mha"))
+    input_files = glob(str(input_folder + "/*.tiff")) + glob(str(input_folder + "/*.nii.gz"))
     input_file_name = input_files[0]
-    output_file_name = output_folder + "/output.mha"
+    output_file_name = output_folder + "/output.nii.gz"
 
     # predict a single numpy array
     img, props = SimpleITKIO().read_images([input_file_name])
