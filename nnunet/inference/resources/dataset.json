@@ -29,5 +29,5 @@
         "Zone 11 L (Left External Iliac Artery)": 23
     },
     "numTraining": 50,
-    "file_ending": ".mha"
+    "file_ending": ".nii.gz"
 }
